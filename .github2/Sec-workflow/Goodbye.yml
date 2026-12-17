@@ -1,0 +1,9 @@
+name: Second workflow
+on: 
+  push: 
+jobs: 
+  hello: 
+    runs-on: ubuntu-latest
+    steps: 
+      - name: print GoodBye
+        run: echo "Goodbye from GitHub workflow"

@@ -4,3 +4,6 @@ Git training Dec2026
 - review
 - Test
 - Approve
+- Rollback
+- Commit
+- push
